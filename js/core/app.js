@@ -51,6 +51,18 @@
   }
 
   /**
+   * Obtiene el contenedor DOM de una sección por su atributo data-section-container.
+   * @param {string} sectionName
+   * @returns {HTMLElement|null}
+   */
+  function getSectionContainer(sectionName) {
+    if (typeof sectionName !== "string" || sectionName.length === 0) {
+      return null;
+    }
+    return document.querySelector('[data-section-container="' + sectionName + '"]');
+  }
+
+  /**
    * Lee un valor de localStorage sin interrumpir el sitio si el almacenamiento está restringido.
    * @param {string} key
    * @returns {string|null}
@@ -131,7 +143,8 @@
     getData: getData,
     dom: {
       createEl: createEl,
-      createExternalLink: createExternalLink
+      createExternalLink: createExternalLink,
+      getSectionContainer: getSectionContainer
     },
     storage: {
       get: readStorage,
