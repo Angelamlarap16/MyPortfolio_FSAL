@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Estilos de impresión para hoja de vida (#cv-imprimible)
+   Enlazada con media="print" en index.html
+   ========================================================================== */
+
+@page {
+  margin: 14mm 16mm;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 10pt;
+  line-height: 1.42;
+}
+
+.skip-link,
+.site-header,
+#contenido-principal,
+.site-footer,
+.hero-cursor,
+.hero-snow {
+  display: none !important;
+}
+
+.printable-cv {
+  display: block !important;
+  color: #111111;
+  background-color: #ffffff;
+}
+
+.cv-header {
+  padding-bottom: 8pt;
+  margin-bottom: 10pt;
+  border-bottom: 1.5pt solid #202A23;
+}
+
+.cv-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 18pt;
+  color: #111111;
+}
+
+.cv-role {
+  margin: 2pt 0 6pt;
+  font-size: 11pt;
+  font-weight: 700;
+  color: #396346;
+}
+
+.cv-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt 12pt;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 9pt;
+  color: #222222;
+}
+
+.cv-section {
+  margin-bottom: 10pt;
+}
+
+.cv-section-title {
+  margin: 0 0 5pt;
+  padding-bottom: 2pt;
+  border-bottom: 0.75pt solid #cccccc;
+  font-family: var(--font-sans);
+  font-size: 10pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #202A23;
+}
+
+.cv-section p {
+  margin: 0 0 4pt;
+  color: #222222;
+}
+
+.cv-item {
+  margin-bottom: 6pt;
+  break-inside: avoid;
+}
+
+.cv-item-title {
+  margin: 0;
+  font-size: 10pt;
+  font-weight: 700;
+  color: #111111;
+}
+
+.cv-item-meta {
+  margin: 1pt 0 3pt;
+  font-size: 9pt;
+  color: #444444;
+}
+
+.cv-list {
+  margin: 2pt 0 0;
+  padding-left: 14pt;
+}
+
+.cv-list li {
+  margin-bottom: 2pt;
+}
+
+a {
+  color: #111111;
+  text-decoration: none;
+}

@@ -17,14 +17,18 @@
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
     rel="stylesheet">
 
-  <!-- Hoja de estilos principal -->
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Hojas de estilo modulares en orden de cascada -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
 
   <!-- Datos y lógica en scripts clásicos con defer para funcionar en archivo local y GitHub Pages -->
   <script src="js/portfolio-data.js" defer></script>
   <script src="js/core/app.js" defer></script>
   <script src="js/core/ui-controls.js" defer></script>
   <script src="js/sections/hero.js" defer></script>
+  <script src="js/sections/projects.js" defer></script>
   <script src="js/sections/profile.js" defer></script>
   <script src="js/sections/contact.js" defer></script>
   <script src="js/features/cv.js" defer></script>
